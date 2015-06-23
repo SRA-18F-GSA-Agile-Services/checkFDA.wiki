@@ -1,5 +1,3 @@
-
-# Our Team
 ### Jenny Madorsky
 * Product Manager
 * 703-587-4071 

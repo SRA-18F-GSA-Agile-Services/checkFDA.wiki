@@ -3,6 +3,13 @@
 * What will you finish in the next 3 hours?
 * What is blocking you? Can anyone help?
 
+## 5 Key Principles 
+1. Put the needs of the **user** first
+2. Release early, iteratively, and **often**
+3. Don't slow down **delivery**
+4. Only do it if it adds **value**
+5. Work in the **open**
+
 ## Goals by Day 
 * **Wednesday 6/17**- Getting Ready and Prep
 * **Thursday 6/18**- Settling on our Idea

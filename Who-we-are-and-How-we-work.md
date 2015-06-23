@@ -10,6 +10,12 @@ We began in Germany in 1969, and built a reputation for making products people l
 
 For more information please visit us at [The Frog Design Website](http://www.frogdesign.com/)
 
+## Daily Stand Ups 9am, 12pm, 3pm
+* What did you accomplish in the past 3 hours?
+* What will you finish in the next 3 hours?
+* What is blocking you? Can anyone help?
+
+
 ## 5 Key Principles 
 1. Put the needs of the **user** first
 2. Release early, iteratively, and **often**

@@ -1,3 +1,21 @@
+## SRA
+At SRA we combine our creativity, mission experience, technology acumen and domain expertise to deliver innovative IT solutions and professional services in support of the toughest mission and operational challenges of the U.S. government. We are inspired by our customers’ missions  and provide the best people, working together to generate the best ideas, to deliver the best possible performance - all driven by our enduring values of Honesty and Service®. 
+
+SRA was founded in 1978 and employs over 5,500 professionals who are passionate about creating innovative solutions that help solve some of the most complex challenges in national and homeland security, counterterrorism and intelligence, law enforcement, energy, the environment, health, veterans affairs, agriculture, commerce, transportation and beyond. 
+
+For more information please visit us at [The SRA Website](https://www.sra.com/)
+
+## Frog
+this is who frog is 
+
+## 5 Key Principles 
+1. Put the needs of the **user** first
+2. Release early, iteratively, and **often**
+3. Don't slow down **delivery**
+4. Only do it if it adds **value**
+5. Work in the **open**
+
+
 ## Development Kanban
 1. **Backlog**- Just an idea that is assigned a value and an estimated size of resources needed to be implemented.
 2. **In Design**- Working on a design for the idea. 
@@ -8,9 +26,4 @@
 7. **Ready for Deploy**- All tests pass and ready for production deploy. 
 8. **Done**- Product owner has accepted, has been merged into master, and has been deployed to production.
 
-## 5 Key Principles 
-1. Put the needs of the **user** first
-2. Release early, iteratively, and **often**
-3. Don't slow down **delivery**
-4. Only do it if it adds **value**
-5. Work in the **open**
+

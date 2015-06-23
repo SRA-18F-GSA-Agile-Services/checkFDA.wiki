@@ -1,5 +1,5 @@
 # Welcome to the SearchFDA wiki
-![](http://i.crn.com/logos/sra.jpg)![](https://pbs.twimg.com/profile_images/459015000372178944/M9Q4LX3U_400x400.png)
+![](http://www.brandsoftheworld.com/sites/default/files/styles/logo-thumbnail/public/0020/0373/brand.gif?itok=VQJMe00a)![](http://cf.juggle-images.com/matte/white/280x280/frog-design-1-logo-primary.jpg)
 ## Daily Stand Ups 9am, 12pm, 3pm
 * What did you accomplish in the past 3 hours?
 * What will you finish in the next 3 hours?

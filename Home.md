@@ -4,8 +4,8 @@
 This Wiki contains information about SRA's and Frog's planning of the CheckFDA application. The section below is filled with helpful internal links.
 ## Useful links 
 * For information about SRA and Frog please refer to the [who we are](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Who-we-are)
-* For information about our [proposed user](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Proposed-User)
-* For information about [our team and our roles](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team)
+* For information about our [proposed user](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Perspective)
+* For information about [our team and our roles](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Team)
 * For information on [how we work](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/How-we-work) in an Agile manor 
 * Our summary of the proposal [requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Requirements-Summary)
 

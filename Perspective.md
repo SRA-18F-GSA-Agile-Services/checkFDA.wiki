@@ -1,4 +1,3 @@
-## Proposed User
 ![](https://s-media-cache-ak0.pinimg.com/236x/56/82/31/568231d8d7cee530277bf5ca0e6844e7.jpg)
 ### Stacy Soccer Mom 
 Stacy is a working mom with 3 kids. She sometimes listens to the news and browses Facebook for updates. She wants a quick and credible place to ask about potential recalls and drug information to keep her family safe.

@@ -130,3 +130,12 @@ Stacy is a working mom with 3 kids. She sometimes listens to the news and browse
 
 ### Full Stack
 1. 5 LCATs
+
+## Goals by Day 
+* **Wednesday 6/17**- Getting Ready and Prep
+* **Thursday 6/18**- Settling on our Idea
+* **Friday 6/19**- Building a Backlog
+* **Monday 6/22**- Development begins, Draft Results page design, Build the MVP (minimal viable product) 
+* **Tuesday 6/23**- Finish the MVP
+* **Wednesday 6/24 - Thursday 6/25**- Implement Extra Features and Harden Final Product
+* **Friday 6/26**- DELIVER THE PRODUCT!

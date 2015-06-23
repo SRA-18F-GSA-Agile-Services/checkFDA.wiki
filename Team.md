@@ -1,62 +1,83 @@
 
 # Our Team
-* Jenny Madorsky
-  * Product Manager
-  * 703-587-4071
-* Drew Price
+### Jenny Madorsky
+* Product Manager
+* 703-587-4071 
+
+
+### Drew Price
   * Development Lead
   * 
-* Marcy Jacobs
+
+### Marcy Jacobs
   * Design Lead 
   * 
-* Scott Bennett
+
+### Scott Bennett
   * 
   * 
-* Brian Conn
+
+### Brian Conn
   * 
   * 
-* Ahmad Yasin
+
+### Ahmad Yasin
   * 
   * 
-* Holly Harding
+
+
+### Holly Harding
   * 
   * 
-* Kevin London
+
+### Kevin London
   * 
   * 
-* Caroline Bone
+
+### Caroline Bone
   * 
   * 
-* Andy Couch
+
+### Andy Couch
   * 
   * 
-* Drew Miller 
+
+### Drew Miller 
   * 
   * 
-* Adam Ventre
+
+### Adam Ventre
   * 
   * 
-* Eric Smith
+
+### Eric Smith
   * 
   * 
-* Mike Lee
+
+### Mike Lee
   * Developer 
   * 210-912-5541
-* Graham Turner
+
+### Graham Turner
   * Historian
   * 202-615-7722
-* Ellie Clarke
+
+### Ellie Clarke
   * Proposal Manager
   * 202-487-7287
-* John Tanner
+
+### John Tanner
   * 
   * 571-279-5391
-* Rick Dunn
+
+### Rick Dunn
   * 
   * 
-* John Ludeke
+
+### John Ludeke
   * 
   * 
-* Shaf Mohebbi
+
+### Shaf Mohebbi
   * 
   * 

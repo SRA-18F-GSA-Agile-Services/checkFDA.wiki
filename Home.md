@@ -10,11 +10,3 @@ This Wiki contains information about SRA's and Frog's planning of the CheckFDA a
 * For information on [how we work](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/How-we-work) in an Agile manor 
 * Our summary of the proposal [requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Requirements-Summary)
 
-
-## 5 Key Principles 
-1. Put the needs of the **user** first
-2. Release early, iteratively, and **often**
-3. Don't slow down **delivery**
-4. Only do it if it adds **value**
-5. Work in the **open**
-

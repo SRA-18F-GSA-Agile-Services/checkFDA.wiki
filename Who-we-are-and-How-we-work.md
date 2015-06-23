@@ -6,7 +6,9 @@ SRA was founded in 1978 and employs over 5,500 professionals who are passionate 
 For more information please visit us at [The SRA Website](https://www.sra.com/)
 
 ## Frog
-this is who frog is 
+We began in Germany in 1969, and built a reputation for making products people love. As we grew, our work expanded from industrial design to software and into the full set of experiences people have with a brand. Today our global teams solve systemic problems, identify hidden opportunities, and bring new products to market.
+
+For more information please visit us at [The Frog Design Website](http://www.frogdesign.com/)
 
 ## 5 Key Principles 
 1. Put the needs of the **user** first

@@ -22,7 +22,7 @@
 #How We Communicate
 
 1. Our primary means for team based chat communication is [Slack](https://slack.com/).
-# We have a separate chat channels for each major aspect of our technical proposal process. Example Design team posts in the UX Design channel and Technical aspects of the data is in the FDA-Technical channel.
+  * We have a separate chat channels for each major aspect of our technical proposal process. Example Design team posts in the UX Design channel and Technical aspects of the data is in the FDA-Technical channel.
 
 2. Development Kanban through [waffle.io](https://waffle.io/). These are our 
   1. **Backlog**- Just an idea that is assigned a value and an estimated size of resources needed to be implemented.

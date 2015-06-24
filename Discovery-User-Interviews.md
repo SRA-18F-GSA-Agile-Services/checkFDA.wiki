@@ -42,6 +42,7 @@
 * Have you used government-related resources for food and drug information?
 * What were some of your primary concerns and questions about the drugs you were prescribed?
 * Have you ever had an adverse side effect or reaction related to a medication? What did you do? 
+
 ### Insights
 
 ##### 1. Many Types of Caregivers

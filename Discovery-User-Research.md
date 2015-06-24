@@ -32,6 +32,16 @@
 ##### 11) Rachel, 30-year-old female 
 * Takes multiple daily medications for thyroid and mood stabilization
 
+### Interview Questions
+* What are some unsolved problems around making potential side effects, recalls, or undesirable experience associated with the use of medical devices, drugs, or food?
+* Do you have any concerns around this topic?
+* Where do you typically go to find this information?
+* What information are they searching for?
+* How are you preparing to talk with their physicians about these things?
+* Did you read about or research any drugs that you have been prescribed in the past year?
+* Have you used government-related resources for food and drug information?
+* What were some of your primary concerns and questions about the drugs you were prescribed?
+* Have you ever had an adverse side effect or reaction related to a medication? What did you do? 
 ### Insights
 
 ##### 1. Many Types of Caregivers

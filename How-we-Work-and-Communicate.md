@@ -25,14 +25,15 @@
   * We have a separate chat channels for each major aspect of our technical proposal process. Example Design team posts in the UX Design channel and Technical aspects of the data is in the FDA-Technical channel.
 
 2. Development Kanban through [waffle.io](https://waffle.io/). These are our 
-  1. **Backlog**- Just an idea that is assigned a value and an estimated size of resources needed to be implemented.
-  2. **In Design**- Working on a design for the idea. 
-  3. **Ready for Development**- The idea has been turned into a design and is ready to be assigned for development.
-  4. **In Development**- Design has been assigned to a developer or development team and is being implemented with Unit Tests
-  5. **Ready for Test**- Implementation is done, Unit Tests have all pass, CodeNarc passed, peer reviewed, DOD complete, ready for Functional and Automated Tests. 
-  6. **In Test**- User Stories are being checked, writing Automated and Functional tests, check the NFR.
-  7. **Ready for Deploy**- All tests pass and ready for production deploy. 
-  8. **Done**- Product owner has accepted, has been merged into master, and has been deployed to production.
+  ## Development Kanban
+1. **Backlog**- Just an idea with a relative business value and an estimated job size.
+2. **In Design**- Working on a design for the idea, creating acceptance criteria, validating with users. 
+3. **Ready for Development**- The idea is fully formed and is ready to be pulled into development.
+4. **In Development**- Implementing idea and writing/passing unit tests
+5. **Ready for Test**- Implementation is done according to the Definition of Done, unit tests have all passed, CodeNarc passed, peer reviewed, ready to be pulled into functional, automated, and user testing. 
+6. **In Test**- Testing acceptance criteria, writing automated and functional tests, checking non-functional requirements, testing/validating with users.
+7. **Ready for Deploy**- All tests pass and ready for production deploy. 
+8. **Done**- Product owner has accepted, has been merged into master, and has been deployed to production.
 
 ## Definition of Done
 

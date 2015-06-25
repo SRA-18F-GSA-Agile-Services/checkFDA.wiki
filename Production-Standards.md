@@ -11,7 +11,8 @@ Prior to marking a user story as done, the user story is:
 
 Additional considerations are applied to each user story, including code quality, security, accessibility, performance and scalability. 
 
-**Code Quality:**
+## Code Quality
+
 During peer-reviews we focus on code quality to ensure the code is:
 * Clear
 * Organized
@@ -22,10 +23,11 @@ During peer-reviews we focus on code quality to ensure the code is:
 * Not duplicative
 * Refactored where necessary
 
-**Security:**
+## Security
+
 We review security for all pages to ensure we have defended against XSS and CSRF. 
 
-**Accessibility:**
+## Accessibility 
 Pages are evaluated for accessibility to ensure that the following use cases pass:
 * I need to be able to execute product functions from a keyboard on software where the function itself or the result of performing a function can be discerned textually.
 * I need to be able to have on-screen focus on all UI elements that can be accessed by the keyboard. 

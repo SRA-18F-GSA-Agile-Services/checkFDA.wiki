@@ -53,7 +53,7 @@ Now let’s imagine that you are the adult child of an aging mother who has Alzh
 In this next scenario, you have just returned from a camping trip when you read online a story about a recall of Sabra hummus in your area. You remember that you and your friends were eating Sabra over the weekend. You want to know more details about the food recall.
 
 ###### Scenario 3
-In a third scenario you are the parent of a child with severe Eczema. The doctor has prescribed a steroid topical medicine Elidel, but hasn’t provided much other information. You think steroids might be too severe, and you’re concerned about how or if to use it. 
+In a third scenario you are the parent of a 6-year-old son with severe Eczema. The doctor has prescribed a steroid topical medicine Elidel, but hasn’t provided much other information. You think steroids might be too severe, and you’re concerned about how or if to use it. 
 
 ###### Scenario 4
 Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
@@ -78,21 +78,21 @@ Your significant other has just been diagnosed with cancer and prescribed 2 diff
 ### Additional Use Cases to Test
 
 ##### Scenario 5
-* Answers Use Case: ‘Does this recall affect me?’ 
-
-##### Scenario 6
 * Answers Use Case: ‘What is typical treatment for people like me?’ 
 
-##### Scenario 7
+##### Scenario 6
 * Answers Use Case: ‘Is there a generic?’
- 
-###### Scenario 5
-You have been on and off different medications for depression for the past several year and as a result have experienced a 'rollercoaster' of related side effects, including most recently, Paxil. Your doctor has recommended a new medicati
 
-###### Scenario 6
+##### Scenario 7
+* Answers Use Case: ‘Is this medical device safe to use?’ 
+
+###### Scenario 5
 You have been on and off different medications for depression for the past several year and as a result have experienced a 'rollercoaster' of related side effects, including most recently, Paxil. Your doctor has recommended a new medication Celexa, but you are wondering if this treatment is typical for people like you. You also want to know what types of reactions they have experienced so you can compare medications and make an informed decision for switching treatments.
 
-###### Scenario 7
+###### Scenario 6
 You've been taking the medication Paxil take medication regularly and want the cheapest version. Target supplied the medicine cheaply, but then stopped carrying it. You wonder about another source, perhaps a generic alternative. You want want to find out if there is a generic and if they are really the same in terms of effectiveness and side effects.
+
+###### Scenario 7
+Your 12-year-old daughter has Type 1 diabetes. She has been using a Medtronic blood glucose pump system called MiniMed 530G. However, you recently heard about DexCom's continuous glucose monitoring system called Dexcom G4 Platinum. This system enables you to track your daughter's blood glucose levels through a Dexcom Share app on your phone. You are seriously considering making a switch because of this feature, but want to do some more research before talking with your daughter's physician. 
  
 

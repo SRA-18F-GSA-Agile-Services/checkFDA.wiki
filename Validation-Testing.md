@@ -47,7 +47,7 @@ Here you can see an open search box on the FDA site called CheckFDA. You can use
 See interviewer questions below all scenarios.
 
 ###### Scenario 1 
-Now let’s imagine that you are the adult child of an aging mother who has ALS progressive nerve cell disease. Your mother recently stopped taking a couple medications and changed to another called Rilutek. After a couple days, your mother complains to you of hallucinations and she starts to act strangely like swatting at the air. You are very concerned, but the doctor says this behavior is part of her condition. However, you think it could possibly be due to her new medication routine.
+Now let’s imagine that you are the adult child of an aging mother who has Alzheimer's disease. Your mother recently stopped taking medications Namenda and Exelon and changed to another called Aricept. After a couple days, your mother complains to you of hallucinations and she starts to act strangely like swatting at the air. You are very concerned, but the doctor says this behavior is part of her condition. However, you think it could possibly be due to her new medication routine.
 
 ###### Scenario 2
 In this next scenario, you have just returned from a camping trip when you read online a story about a recall of Sabra hummus in your area. You remember that you and your friends were eating Sabra over the weekend. You want to know more details about the food recall.

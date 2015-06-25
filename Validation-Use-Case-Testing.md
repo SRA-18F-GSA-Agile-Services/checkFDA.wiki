@@ -56,7 +56,7 @@ In this next scenario, you have just returned from a camping trip when you read 
 In a third scenario you are the parent of a 6-year-old son with severe Eczema. The doctor has prescribed a steroid topical medicine Elidel, but hasn’t provided much other information. You think steroids might be too severe, and you’re concerned about how or if to use it. 
 
 ###### Scenario 4
-Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
+Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs.
 
 ##### Questions for All Scenarios
 ###### Input Questions:

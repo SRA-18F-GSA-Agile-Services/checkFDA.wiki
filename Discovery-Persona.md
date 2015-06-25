@@ -21,11 +21,11 @@ _**What are the drug interactions?**_
 
 _**What is typical treatment for people like me?**_
 * Situation: Stacy's herself has been on and off different medications for depression for the past several years. She has experienced a 'rollercoaster' of related side effects. Her doctor has recommended a new medication, but she is wary about negative reactions. She also wonders if that treatment is typical for people like her, and what types of reactions they have experienced so she can compare medications and make an informed decision.
-* Search Action: 'Celexa side effects women' and 'Elavil vs. Celexa'
+* Search Action: 'Celexa side effects women' and 'Paxil vs. Celexa'
 
 _**Is there a generic version?**_
 * Situation: Stacy takes her medication regularly and wants the cheapest version. Target supplied the medicine cheaply, but then stopped carrying it. Stacy wonders about another source, perhaps a generic alternative. She wants to find out if they are really the same in terms of effectiveness and side effects.
-* Search Action: 'generic of Elavil'
+* Search Action: 'generic of Paxil'
 
 
 ### Behaviors & Attitudes

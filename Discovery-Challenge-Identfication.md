@@ -1,6 +1,6 @@
 ### Challenge to Solve For
 ####Our challenge is to....
-**1) Create one place for consumers to search on FDA drug, medical device, or food information that visualizes fast answers to questions decrease anxiety that they are not getting the correct, full picture.**
+**1) Create one place for consumers to search on FDA drug, medical device, or food information that visualizes fast answers to questions and decrease anxiety that they are not getting the correct, full picture.**
 * _Winner: We deliver visualization, actual data in a digestible format that is more customized._
 
 2) Help patients who think they are having an adverse event to a medication but are not sure, find out through a guided online experience.

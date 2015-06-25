@@ -24,5 +24,6 @@
 | Tool Name        | Logo and Link | Description  |
 | ------------- |------------| -----|
 | Slack | ![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTe8wz7beVRMP8PDWxroGgbD0ZVhxkKqBtFVtLdK8fLVBNhEFlM) https://slack.com/ | Slack offers persistent chat rooms organized by topic, as well as private groups and direct messaging.
+| Waffle IO | ![](https://waffle.io/blog/assets/images/site-logo.png) https://waffle.io/ | Waffle listens to the cues in your process to update your work status automatically. Waffle.io is integrated with GitHub and allows you to view issues related to a particular repository. It allows you to create your own columns of tasks and visualize the workflow of the repository.
 | WebEx | ![](http://www.webex.com/includes/images/header-footer/wordmark_lockupx2.png) http://www.webex.com/ | WebEx is a company that provides on-demand collaboration, online meeting, web conferencing and videoconferencing applications. 
 | Conference Calls | ![](http://icons.iconarchive.com/icons/icons8/windows-8/128/Users-Conference-icon.png) | Good Old Fashion Audio calls supported usually through some visual

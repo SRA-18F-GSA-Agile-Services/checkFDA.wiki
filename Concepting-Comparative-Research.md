@@ -11,5 +11,9 @@
 * https://www.patientslikeme.com/treatments/show/169#overview
 * http://news.patientslikeme.com/press-release/patientslikeme-and-fda-sign-research-collaboration-agreement
 * http://www.drugs.com/condition/malignant-disease.html
+* https://support.google.com/websearch/answer/2364942?p=medical_conditions&rd=1
 
-### PatientsLikeMe Examples
+### PatientsLikeMe Examples for Inspiration
+
+
+### Google Examples for Inspiration

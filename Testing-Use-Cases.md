@@ -1,9 +1,3 @@
-### Interviewees
-* Brian, 32-year-old male: Wednesday, June 24
-
-***
-
-
 ### Team Prep
 ##### General Concept
 * Set up context

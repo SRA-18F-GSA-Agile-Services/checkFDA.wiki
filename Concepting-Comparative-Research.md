@@ -38,17 +38,17 @@
 ##### Google Right-Hand Cards 
 ###### Drug Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=namenda
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="Smiley face" height="350" width="250">
 
 ####### Condition Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Summary.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Summary.png" alt="Smiley face" height="350" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition.png" alt="Smiley face" height="350" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition_Treatment.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition_Treatment.png" alt="Smiley face" height="350" width="250">
 
 ###### Medical Search Overview
 * https://support.google.com/websearch/answer/2364942?p=medical_conditions&rd=1
@@ -56,12 +56,12 @@
 ##### WebMD
 ###### Drug Description, Side Effects, Precautions, Interactions, Overdose, Reviews
 * http://www.webmd.com/drugs/2/drug-17410/actos-oral/details
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/WebMD_Drug_Overview.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/WebMD_Drug_Overview.png" alt="Smiley face" height="275" width="250">
 
 ##### Drugs.com
 ###### Drug Description, Side Effects, Dosage, Interactions
 * http://www.drugs.com/condition/malignant-disease.html
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Drugs.com_Drug_Overview.png" alt="Smiley face" height="250" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Drugs.com_Drug_Overview.png" alt="Smiley face" height="275" width="250">
 
 ### Drugs Recall Examples
 * http://www.recalls.gov/cpsc.html

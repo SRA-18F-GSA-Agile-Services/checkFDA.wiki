@@ -17,5 +17,5 @@
 * Content Strategy: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Solutioning-Content-Strategy
 
 ### Testing
-* Validation Use Case Testing: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Validation-Use-Case-Testing
+* Validation Use Case Testing: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Testing-Use-Cases
 * Recommendations for Development: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Testing-Recommendations-for-Development

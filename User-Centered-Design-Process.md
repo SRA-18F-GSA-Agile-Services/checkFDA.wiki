@@ -10,12 +10,11 @@
 ### Concepting
 * Comparative Research: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Concepting-Comparative-Research
 * Ideation: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Concepting-Ideation
-* Opportunity Canvas: 
+* Opportunity Canvas: TBD Holly
 
 ### Solutioning
 * Story Map: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Solutioning-Story-Map
-* Content Strategy: 
-* GitHub Backlog:
+* Content Strategy: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Solutioning-Content-Strategy
 
 ### Testing
 * Validation Use Case Testing: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Validation-Use-Case-Testing

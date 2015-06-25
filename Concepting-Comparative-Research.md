@@ -61,7 +61,7 @@
 ##### Drugs.com
 ###### Drug Description, Side Effects, Dosage, Interactions
 * http://www.drugs.com/condition/malignant-disease.html
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Drugs.com_Drug_Overview.png" alt="Smiley face" height="275" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Drugs.com_Drug_Overview.png" alt="drugs.com" height="275" width="250">
 
 ### Drugs Recall Examples
 * http://www.recalls.gov/cpsc.html

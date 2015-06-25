@@ -19,4 +19,4 @@
 
 ### Testing
 * Validation Use Case Testing: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Validation-Use-Case-Testing
-* Recommendations for Development: 
+* Recommendations for Development: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Testing-Recommendations-for-Development

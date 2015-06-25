@@ -75,7 +75,11 @@ Your significant other has just been diagnosed with cancer and prescribed 2 diff
 * How might you refine your search to get the information you’re looking for?
 
 
+### Additional Use Cases to Test
+###### Scenario 5
+Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
 
- 
+###### Scenario 6
+Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
  
 

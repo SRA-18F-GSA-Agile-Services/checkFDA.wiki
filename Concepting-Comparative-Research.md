@@ -1,4 +1,4 @@
-### Drug Categories (in order of commonality)
+### Drug Info Categories (in order of commonality)
 * General description
 * Side effects
 * Precautions

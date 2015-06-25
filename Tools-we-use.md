@@ -16,7 +16,7 @@
 # Design 
 | Tool Name        | Logo and Link | Description  |
 | ------------- |------------| -----|
-| Balsamic | ![](http://ellisphoto.se/wp-content/uploads/2015/01/logo-balsamiq.png) https://balsamiq.com/ | Balsamiq Mockups is a rapid wireframing tool that helps you Work Faster & Smarter. It reproduces the experience of sketching on a whiteboard, but using a computer.
+| Balsamiq | ![](http://ellisphoto.se/wp-content/uploads/2015/01/logo-balsamiq.png) https://balsamiq.com/ | Balsamiq Mockups is a rapid wireframing tool that helps you Work Faster & Smarter. It reproduces the experience of sketching on a whiteboard, but using a computer.
 | Stories on Board | http://storiesonboard.com/ | The User Story Mapping Tool for delivering the right product right on time. Turn your flat Product Backlog into a User Story Map 
 
 # Communication 

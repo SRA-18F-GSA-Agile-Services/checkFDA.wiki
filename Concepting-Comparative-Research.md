@@ -1,3 +1,20 @@
+### Drug Categories (in order of commonality)
+* General description
+* Side effects
+* Precautions
+* Interactions
+* Dosage
+* Reviews
+* Compare 2 treatments
+* Severity of side effects
+* Conditions treatment addresses
+* Other treatments of people with condition this treatment addresses
+* Age/Gender of people on treatment
+* Number of people on different doses
+* Length of time on treatment
+* Reason for stopping treatment 
+* New medication after stopping treatment
+
 ### Drug Side (Adverse) Effects & Labeling Examples
 
 ##### patientslikeme 

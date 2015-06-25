@@ -24,6 +24,8 @@
 * 'generic' should pull information from label on generic name of drug
 * 'inactive ingredient' should trigger the ingredient list for that one drug, not all drugs
 * 'recall' should pull recalls that meet the descriptor like 'Sabra', and not the word 'recall' itself. I want to search under the recall category for Sabra, not the recall category for 'Sabra OR recall' because then I just get ALL recalls.
+* a geographic location like 'San Francisco' should pull recall map. 
+* a demographic text like 'for women' should pull up demographic information about other people taking treatment.
 
 ######Future New Data Set Recommendations
 * 'side effect' should trigger a list of top side effects (nausea, dizziness) when FDA info available

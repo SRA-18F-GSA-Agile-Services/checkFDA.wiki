@@ -56,7 +56,7 @@
 ##### WebMD
 ###### Drug Description, Side Effects, Precautions, Interactions, Overdose, Reviews
 * http://www.webmd.com/drugs/2/drug-17410/actos-oral/details
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/WebMD_Drug_Overview.png" alt="Smiley face" height="275" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/WebMD_Drug_Overview.png" alt="webmd" height="275" width="250">
 
 ##### Drugs.com
 ###### Drug Description, Side Effects, Dosage, Interactions

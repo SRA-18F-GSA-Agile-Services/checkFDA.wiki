@@ -41,14 +41,13 @@
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="Smiley face" height="250" width="250">
 
 ####### Condition Detail
-* https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/commit/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261" alt="google1" height="350" width="250">
+* https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Summary.png" alt="summary" height="350" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition.png" alt="Smiley face" height="300" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Condition.png" alt="condition" height="300" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Condition_Treatment.png" alt="Smiley face" height="350" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="treatment" height="350" width="250">
 
 ###### Medical Search Overview
 * https://support.google.com/websearch/answer/2364942?p=medical_conditions&rd=1

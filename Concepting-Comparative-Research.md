@@ -26,7 +26,7 @@
 
 ###### Drug Label - Precautions, Instructions, Side Effects, Interactions
 * https://www.patientslikeme.com/treatments/show/169#information
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_Label_Description.png" alt="treatment" height="800" width="300">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_Label_Description.png" alt="treatment" height="300" width="800">
 
 ###### Condition Overview -- Symptoms, Compare Treatments w/ Side Effects
 * https://www.patientslikeme.com/conditions/8

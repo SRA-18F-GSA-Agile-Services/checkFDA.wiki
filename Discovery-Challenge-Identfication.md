@@ -19,3 +19,21 @@
 * _Cut: Researchers are lower on priority list for appealing to them._ 
 
 ### Vision 
+**1) Create one place for consumers to search on FDA drug, medical device, or food information that visualizes fast answers to questions decrease anxiety that they are not getting the correct, full picture.**
+
+#####Consumer Value
+* See everything related to search query
+* Visualize data in easy-to-understand, digestible format
+* Depending on how question is asked, answer is presented in different ways and prioritizes certain content based on a search algorithm
+* View related news articles
+* See trends in chronological order 
+* See recall by geography and by knowing consumer location
+* Submit adverse events reports
+* Submit comments on research result
+* Share with friends who might be interested
+* Create FDA cards that 
+
+#####Business Value
+* Provide analytics about searches and search locations that occur
+* See trending search terms
+* Opportunity to partner with patientslikeme, walgreens, apps etc. to get the content out through different distribution channels

@@ -13,7 +13,7 @@
 * Opportunity Canvas: 
 
 ### Solutioning
-* Story Map: 
+* Story Map: https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Solutioning-Story-Map
 * Content Strategy: 
 * GitHub Backlog:
 

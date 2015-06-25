@@ -2,11 +2,6 @@
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/SRA_logo.jpeg" >
 ![](https://fbcdn-profile-a.akamaihd.net/hprofile-ak-ash2/v/t1.0-1/225293_10150196886177847_8120837_n.jpg?oh=3885b4cefddfc4fc94571abaa2e87921&oe=55E74E30&__gda__=1445769630_ab5b86c37c88990580f5751ea2d7d259)
 
-This Wiki contains information about SRA's and Frog's planning of the CheckFDA application. The section below is filled with helpful internal links.
-## Useful links 
-* For information about SRA and Frog please refer to the [who we are](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Who-we-are)
-* For information about our [perspective user](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Perspective)
-* For information about [our team and our roles](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Team)
-* For information on [how we work](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/How-we-work) in an Agile manor 
-* Our summary of the proposal [requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Requirements-Summary)
+This Wiki contains information about SRA's and Frog's planning of the CheckFDA application. The wiki is split two major sections. [Team Design Process ](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team-Design-Process) and [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process). Please visit those sub pages for more information
+
 

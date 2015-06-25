@@ -5,20 +5,13 @@
 * http://www.drugwatch.com/recalls/
 * http://www.fda.gov/Drugs/DrugSafety/PostmarketDrugSafetyInformationforPatientsandProviders/ucm111085.htm
 * http://drugrecalls.com/
-* http://www.webmd.com/drugs/News.aspx
-* http://www.webmd.com/drugs/index-drugs.aspx
 
-
-
-* http://www.drugs.com/condition/malignant-disease.html
-
-
-### PatientsLikeMe Examples for Inspiration
-##### Drug Overview, Side Effects
+### patientslikeme 
+##### Drug Overview, Side Effects, Severity Side Effects, Dosage, Length of Time, Reason Stop
 * https://www.patientslikeme.com/treatments/show/169#overview
 
 ##### Drug Label - Precautions, Instructions, Side Effects, Interactions
-https://www.patientslikeme.com/treatments/show/169#information
+* https://www.patientslikeme.com/treatments/show/169#information
 
 ##### Condition Overview -- Symptoms, Compare Treatments w/ Side Effects
 * https://www.patientslikeme.com/conditions/8
@@ -29,7 +22,7 @@ https://www.patientslikeme.com/treatments/show/169#information
 ##### Partnership b/w patientslikeme and FDA
 * http://news.patientslikeme.com/press-release/patientslikeme-and-fda-sign-research-collaboration-agreement
 
-### Google Examples for Inspiration
+### Google Right-Hand Cards 
 ##### Drug Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=namenda
 
@@ -38,3 +31,11 @@ https://www.patientslikeme.com/treatments/show/169#information
 
 ##### Medical Search Overview
 * https://support.google.com/websearch/answer/2364942?p=medical_conditions&rd=1
+
+### WebMD
+##### Drug Description, Side Effects, Precautions, Interactions, Overdose, Reviews
+* http://www.webmd.com/drugs/2/drug-17410/actos-oral/details
+
+### Drugs.com
+##### Drug Description, Side Effects, Dosage, Interactions
+* http://www.drugs.com/condition/malignant-disease.html

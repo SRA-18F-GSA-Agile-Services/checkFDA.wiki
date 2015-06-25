@@ -13,6 +13,8 @@
 ###### Symptom Overview -- Treatments for Symptom
 * https://www.patientslikeme.com/symptoms/show/9-anxious-mood
 
+###### Drug Cards
+
 ###### Partnership b/w patientslikeme and FDA
 * http://news.patientslikeme.com/press-release/patientslikeme-and-fda-sign-research-collaboration-agreement
 

@@ -2,7 +2,7 @@
 ### Stacy Soccer Mom 
 Stacy is a 45-year-old working mom in San Francisco. She has 3 kids and two aging parents. This makes her part of the 'sandwich generation,' supporting both kids and parents with medical issues. Managing all of the different treatments for her family gets overwhelming. Stacy wants a way to find simple, straightforward answers to her questions about food and medications to keep her family safe.
 
-### Needs:
+### Need
 _**Is this symptom related to a medication?**_
 * Situation: Stacy's mom, who has ALS, started having hallucinations soon after changing up her medication routine. But the doctor says it is just part of her condition. Stacy wonders otherwise.
 * Search Action:'hallucinations and Rilutek'
@@ -28,7 +28,7 @@ _**Is there a generic version?**_
 * Search Action: 'generic of Elavil'
 
 
-### Behaviors & Attitudes:
+### Behaviors & Attitudes
 * Fairly tech savvy 
 * Distrustful of non-reputable sources of info 
 * Trusts medical professionals and prepares for those conversations

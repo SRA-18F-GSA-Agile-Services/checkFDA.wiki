@@ -25,7 +25,7 @@ During peer-reviews we focus on code quality to ensure the code is:
 
 ## Security
 
-We review security for all pages to ensure we have defended against XSS and CSRF. 
+We review security for all pages to ensure we have defended against cross-site scripting (XSS) and cross-site request forgery (CSRF) attacks. 
 
 ## Accessibility 
 Pages are evaluated for accessibility to ensure that the following use cases pass:

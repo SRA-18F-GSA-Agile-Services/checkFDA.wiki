@@ -9,17 +9,17 @@
 3) Help patients and caretakers learn about potential drugs and medical device options and their risk profiles for a specific condition, so that they can make the best medical decisions and prepare to talk with physicians. 
 * _Cut: Can roll into challenge 1._  
 
-4) Create an open platform that is communicates information relating to adverse events but also facilitates patients to report this information in near real-time so the system continues to grow in relevance over time.
+4) Create an open platform that communicates information relating to adverse events but also facilitates patients reporting this information in near real-time so the system continues to grow in relevance over time.
 * _Cut: Definitely beneficial for users to input data into the system but don’t want to replicate data. Set of data that FDA isn’t already tracking._ 
 
 5) Create a platform communicating adverse events that is easily connected to partner outlets like WebMD, patientslikeme, Walgreens or patient advocacy groups so that the information reaches a mass audience.
 * _Cut: Cut because it is difficult to prove this one. Could be part of the story but not something we build this week._ 
 
 6) Create a platform for researchers to easily query the data and receive easily consumable interpretations so they can test hypotheses and use results for research papers.
-* _Cut: Researchers are lower on priority list for appealing to them._ 
+* _Cut: Researchers are lower on priority list than general public._ 
 
 ### Vision 
-**1) Create one place for consumers to search on FDA drug, medical device, or food information that visualizes fast answers to questions decrease anxiety that they are not getting the correct, full picture.**
+**1) Create one place for consumers to search on FDA drug, medical device, or food information that visualizes fast answers to questions and decrease anxiety that they are not getting the correct, full picture.**
 
 #####Consumer Value
 * See everything related to search query
@@ -31,9 +31,8 @@
 * Submit adverse events reports
 * Submit comments on research result
 * Share with friends who might be interested
-* Create FDA cards that 
 
 #####Business Value
 * Provide analytics about searches and search locations that occur
-* See trending search terms
-* Opportunity to partner with patientslikeme, walgreens, apps etc. to get the content out through different distribution channels
+* See trending search terms to be able to take proactive action before official reports come in
+* Opportunity to partner with patientslikeme, Walgreens, apps etc. to get the content out through different distribution channels

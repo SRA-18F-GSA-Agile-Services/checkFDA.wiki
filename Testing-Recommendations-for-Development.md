@@ -23,6 +23,7 @@
 * 'risks' should trigger adverse events and drug label warning information
 * 'generic' should pull information from label on generic name of drug
 * 'inactive ingredient' should trigger the ingredient list for that one drug, not all drugs
+* 'recall' should pull recalls that meet the descriptor like 'Sabra', and not the word 'recall' itself. I want to search under the recall category for Sabra, not the recall category for 'Sabra OR recall' because then I just get ALL recalls.
 
 ######Future New Data Set Recommendations
 * 'side effect' should trigger a list of top side effects (nausea, dizziness) when FDA info available

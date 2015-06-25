@@ -38,7 +38,7 @@
 ##### Google Right-Hand Cards 
 ###### Drug Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=namenda
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="Smiley face" height="350" width="250">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon%20Design%20Archives%20/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="Smiley face" height="250" width="250">
 
 ####### Condition Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1

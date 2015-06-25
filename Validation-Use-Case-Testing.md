@@ -76,10 +76,23 @@ Your significant other has just been diagnosed with cancer and prescribed 2 diff
 
 
 ### Additional Use Cases to Test
+
+##### Scenario 5
+* Answers Use Case: ‘Does this recall affect me?’ 
+
+##### Scenario 6
+* Answers Use Case: ‘What is typical treatment for people like me?’ 
+
+##### Scenario 7
+* Answers Use Case: ‘Is there a generic?’
+ 
 ###### Scenario 5
-Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
+You have been on and off different medications for depression for the past several year and as a result have experienced a 'rollercoaster' of related side effects, including most recently, Paxil. Your doctor has recommended a new medicati
 
 ###### Scenario 6
-Your significant other has just been diagnosed with cancer and prescribed 2 different, complicated medications called Adrucil and Cytoxan. You want to learn more, including if there are any interactions between the drugs and if this is a typical treatment for people like your significant other. 
+You have been on and off different medications for depression for the past several year and as a result have experienced a 'rollercoaster' of related side effects, including most recently, Paxil. Your doctor has recommended a new medication Celexa, but you are wondering if this treatment is typical for people like you. You also want to know what types of reactions they have experienced so you can compare medications and make an informed decision for switching treatments.
+
+###### Scenario 7
+You've been taking the medication Paxil take medication regularly and want the cheapest version. Target supplied the medicine cheaply, but then stopped carrying it. You wonder about another source, perhaps a generic alternative. You want want to find out if there is a generic and if they are really the same in terms of effectiveness and side effects.
  
 

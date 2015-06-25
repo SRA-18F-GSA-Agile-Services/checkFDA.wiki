@@ -4,19 +4,19 @@ Stacy is a 45-year-old working mom in San Francisco. She has 3 kids and two agin
 
 ### Need
 _**Is this symptom related to a medication?**_
-* Situation: Stacy's mom, who has ALS, started having hallucinations soon after changing up her medication routine. But the doctor says it is just part of her condition. Stacy wonders otherwise.
-* Search Action:'hallucinations and Rilutek'
+* Situation: Stacy's mom, who has Alzheimer's, started having hallucinations soon after stopping 2 medications and changed to another called Aricept. But the doctor says it is just part of her condition. Stacy wonders otherwise.
+* Search Action:'hallucinations and Aricept' 
 
 _**Does this recall affect me?**_
 * Situation: After going camping one weekend with friends, Stacy sees an article on Yahoo about a Sabra hummus recall in her area. She remembers eating Sabra on the trip and wonders if the recall impacts the stores she shops at.
 * Search Action: 'Sabra Hummus recall Noe Valley, SF'
 
 _**What is the overall risk profile of this treatment?**_
-* Situation: Stacy's young son has severe Eczema. The doctor has prescribed topical steroids, but Stacy is concerned about the severity of this medication and the potential negative reactions to it. She wants to learn more.
+* Situation: Stacy's young son has severe Eczema. The doctor has prescribed the topical steroid Elidel, but Stacy is concerned about the severity of this medication and the potential negative reactions to it. She wants to learn more.
 * Search Action: 'Elidel side effects for kids'
 
 _**What are the drug interactions?**_
-* Situation: Stacy's husband has been prescribed 2 different, complicated medications. She is concerned about potential interactions between the drugs or with drugs and other foods. The medication pamphlets were too confusing and complex to understand. 
+* Situation: Stacy's husband has been prescribed 2 different, complicated medications Cyramza and Eloxatin. She is concerned about potential interactions between the drugs or with drugs and other foods. The medication pamphlets were too confusing and complex to understand. 
 * Search Action: 'Cyramza and Eloxatin interactions'
 
 _**What is typical treatment for people like me?**_

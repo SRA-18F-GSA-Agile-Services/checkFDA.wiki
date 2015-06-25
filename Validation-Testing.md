@@ -19,7 +19,7 @@
 ##### Scenario 3
 * Answers Use Case: ‘What is the risk profile of this drug?’ 
 
-##### Scenario 3
+##### Scenario 4
 * Answers Use Case: ‘What are drug-on-drug interactions?’ 
 
 ***
@@ -37,7 +37,7 @@ We are looking for your open and honest feedback. Please talk aloud and describe
 
 ##### Concept Validation
 For the next part of the conversation, we’re going to walk through some concepts we created for searching the FDA’s open information. I will share my screen so you can see the same thing I am seeing. 
-_**We need your feedback to help us understand how we could make this a useful search tool for you.**_
+_We need your feedback to help us understand how we could make this a useful search tool for you._
 
 ##### Concept Overview
 ###### Search Box
@@ -64,7 +64,7 @@ Your significant other has just been diagnosed with cancer and prescribed 2 diff
 * Why?
 
 ###### Return Questions
-* Describe what you see here
+* Describe what you see here.
 * What are your reactions?
 * What else would you expect to see?
 * What is helpful about this view?

@@ -1,16 +1,18 @@
-## Daily Stand Ups 9am, 12pm, 3pm
+[[Home]] ▸ [[Team Design Process]] ▸ **How We Work**
+
+### Daily Stand Ups 9am, 12pm, 3pm
 * What did you accomplish in the past 3 hours?
 * What will you finish in the next 3 hours?
 * What is blocking you? Can anyone help?
 
-## 5 Key Principles 
+### 5 Key Principles 
 1. Put the needs of the **user** first
 2. Release early, iteratively, and **often**
 3. Don't slow down **delivery**
 4. Only do it if it adds **value**
 5. Work in the **open**
 
-## Goals by Day 
+### Goals by Day 
 * **Wednesday 6/17**- Getting Ready and Prep
 * **Thursday 6/18**- Settling on our Idea
 * **Friday 6/19**- Building a Backlog
@@ -19,9 +21,9 @@
 * **Wednesday 6/24 - Thursday 6/25**- Implement Extra Features and Harden Final Product
 * **Friday 6/26**- DELIVER THE PRODUCT!
 
-## Development Kanban through [waffle.io](https://waffle.io/) 
+### Development Kanban through [waffle.io](https://waffle.io/) 
 
-### Development Kanban
+#### Development Kanban
 1. **Backlog**- Just an idea with a relative business value and an estimated job size.
 2. **In Design**- Working on a design for the idea, creating acceptance criteria, validating with users. 
 3. **Ready for Development**- The idea is fully formed and is ready to be pulled into development.

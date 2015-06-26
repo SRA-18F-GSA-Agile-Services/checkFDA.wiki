@@ -1,4 +1,4 @@
-[[Home]] ▸ [[Team Design Process]] ▸ **Our Standards**
+[[Home]] ▸ [[Team Overview]] ▸ **Our Standards**
 
 ### Definition of Done
 

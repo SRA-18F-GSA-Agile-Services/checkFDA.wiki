@@ -1,4 +1,7 @@
+[[Home]] ▸ [[Team Design Process]] ▸ **Project Requirements**
+
 ### Full Stack Criteria
+
 1. Assigned one leader, gave that person authority and responsibility, and held that person accountable for the quality of the prototype submitted
 2. Assembled a multidisciplinary and collaborative team including a minimum of 5 labor categories from the Development Pool labor categories to design and develop the prototype
 3. Understand what people need, by including people in the prototype development and design process

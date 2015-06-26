@@ -1,8 +1,10 @@
+[[Home]] ▸ [[User Centered Design Process]] ▸ **Concepting Ideation**
+
 ### Consumer-Related Concept Ideas
 
 ##### 1. FDA Snapshot Standard
-Standarized drug or device web 'cards', like food label that is easily recognizable and surfaced in places like google searches.
-* _Consumer Value_: Quick, glanceable overview of what they are looking for where they are searching.
+Standardized drug or device web 'cards', like food label that is easily recognizable and surfaced in places like google searches.
+* _Consumer Value_: Quick, glance-able overview of what they are looking for where they are searching.
 * _Business Value_: Create a branded visual that promotes trust and links to openFDA, driving traffic.
 
 ##### 2. Trend Board

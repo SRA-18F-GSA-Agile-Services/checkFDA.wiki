@@ -4,7 +4,7 @@
   * [Our Team](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Team)
   * [How We Work](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/How-we-Work)
   * [Our Tools](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Tools-we-use)
-  * [Our Standards](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Production-Standards)
+  * [Our Standards](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Standards)
   * [Project Requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Requirements)
 
 * [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process)

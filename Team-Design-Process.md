@@ -6,7 +6,7 @@
 
 * [Our Tools](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Tools-we-use): Tools we used to produce our project submission
 
-* [Our Standards](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Production-Standards): Production standards on what we consider production quality work
+* [Our Standards](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Standards): Production standards on what we consider production quality work
 
 * [Project Requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Requirements): Full project requirements from RFQ
 

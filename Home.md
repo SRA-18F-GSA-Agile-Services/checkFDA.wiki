@@ -1,10 +1,10 @@
-
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/SRA_logo.jpeg" >
-![](https://fbcdn-profile-a.akamaihd.net/hprofile-ak-ash2/v/t1.0-1/225293_10150196886177847_8120837_n.jpg?oh=3885b4cefddfc4fc94571abaa2e87921&oe=55E74E30&__gda__=1445769630_ab5b86c37c88990580f5751ea2d7d259)
 ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/UX_Collab_Space_GSA_18F_Procurement/checkFDA_Logo/checkFDA_logo.png?raw=true)
+
 This Wiki contains information about SRA's and Frog's planning of the checkFDA application. The wiki is split two major sections. [Team Design Process ](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team-Design-Process) and [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process). Please visit those sub pages for more information
 
 ## SRA
+![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/SRA_logo.jpeg)
+
 At SRA we combine our creativity, mission experience, technology acumen and domain expertise to deliver innovative IT solutions and professional services in support of the toughest mission and operational challenges of the U.S. government. We are inspired by our customers’ missions  and provide the best people, working together to generate the best ideas, to deliver the best possible performance - all driven by our enduring values of Honesty and Service®. 
 
 SRA was founded in 1978 and employs over 5,500 professionals who are passionate about creating innovative solutions that help solve some of the most complex challenges in national and homeland security, counterterrorism and intelligence, law enforcement, energy, the environment, health, veterans affairs, agriculture, commerce, transportation and beyond. 
@@ -12,6 +12,8 @@ SRA was founded in 1978 and employs over 5,500 professionals who are passionate 
 For more information please visit us at [The SRA Website](https://www.sra.com/)
 
 ## Frog
+![](https://fbcdn-profile-a.akamaihd.net/hprofile-ak-ash2/v/t1.0-1/225293_10150196886177847_8120837_n.jpg?oh=3885b4cefddfc4fc94571abaa2e87921&oe=55E74E30&__gda__=1445769630_ab5b86c37c88990580f5751ea2d7d259)
+
 We began in Germany in 1969, and built a reputation for making products people love. As we grew, our work expanded from industrial design to software and into the full set of experiences people have with a brand. Today our global teams solve systemic problems, identify hidden opportunities, and bring new products to market.
 
 For more information please visit us at [The Frog Design Website](http://www.frogdesign.com/)

@@ -1,4 +1,4 @@
-[[Home]] ▸ **Team Design Process**
+[[Home]] ▸ **Team Overview**
 
 * [Our Team](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Team): Team members with role titles 
 

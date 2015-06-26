@@ -1,4 +1,4 @@
-[[Home]] ▸ [[User Centered Design Process]] ▸ **Discovery Persona**
+[[Home]] ▸ [[User Centered Design Process]] ▸ **Persona**
 
 ![](https://s-media-cache-ak0.pinimg.com/236x/56/82/31/568231d8d7cee530277bf5ca0e6844e7.jpg)
 ### Stacy Soccer Mom 

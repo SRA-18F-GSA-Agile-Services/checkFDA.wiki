@@ -1,10 +1,10 @@
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/UX_Collab_Space_GSA_18F_Procurement/checkFDA_Logo/checkFDA_logo.png?raw=true" height="110" width="600">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/checkFDA_Logo/checkFDA_logo.png" height="110" width="600">
 
 This Wiki contains information about SRA's and Frog's planning of the checkFDA application. The wiki is split two major sections. [Team Design Process ](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team-Design-Process) and [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process). Please visit those sub pages for more information
 
 
 ## SRA
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/SRA_logo.jpeg" height="150" width="300">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/UX_Collab_Space_%20GSA_18F_Procurement/SRA_logo.jpeg" height="150" width="300">
 
 At SRA we combine our creativity, mission experience, technology acumen and domain expertise to deliver innovative IT solutions and professional services in support of the toughest mission and operational challenges of the U.S. government. We are inspired by our customers’ missions  and provide the best people, working together to generate the best ideas, to deliver the best possible performance - all driven by our enduring values of Honesty and Service®. 
 

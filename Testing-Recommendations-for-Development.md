@@ -6,8 +6,7 @@
 * Caroline, 32-year-old female: Thursday, June 25
 * Stephen, 23-year old male: Thursday, June 25
 
-##### Raw Data File PDF
-[Validation_Testing](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/UCD_Artifacts_GitHub/Validation_Testing_Round1_Excel.pdf)
+##### Raw Data File PDF:  [Validation_Testing](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/UCD_Artifacts_GitHub/Validation_Testing_Round1_Excel.pdf)
 
 ### Development Recommendations
 ######Context with Search Help

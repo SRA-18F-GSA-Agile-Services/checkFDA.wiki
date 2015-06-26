@@ -22,22 +22,26 @@
 ##### patientslikeme 
 ###### Drug Overview, Side Effects, Severity Side Effects, Dosage, Length of Time, Reason Stop
 * https://www.patientslikeme.com/treatments/show/169#overview
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_Side_Effects_Severity.png" alt="drug" height="300" width="800">
 
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_Length.png" alt="drug" height="300" width="800">
 
 ###### Drug Label - Precautions, Instructions, Side Effects, Interactions
 * https://www.patientslikeme.com/treatments/show/169#information
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_Label_Description.png" alt="treatment" height="300" width="800">
 
 ###### Condition Overview -- Symptoms, Compare Treatments w/ Side Effects
 * https://www.patientslikeme.com/conditions/8
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Drug_by_Condition.png" alt="condition" height="500" width="900">
 
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Condition_Sex_Age.png" alt="condition" height="500" width="900">
 
 ###### Symptom Overview -- Treatments for Symptom
 * https://www.patientslikeme.com/symptoms/show/9-anxious-mood
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/PLM_Symptom_Drugs.png" alt="symptom" height="300" width="800">
 
 ###### Drug Cards
@@ -49,16 +53,20 @@
 ##### Google Right-Hand Cards 
 ###### Drug Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=namenda
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="treatment" height="450" width="250">
 
 ####### Condition Detail
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Summary.png" alt="treatment" height="450" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Condition.png" alt="condition" height="450" width="250">
 
 * https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#q=alzheimers&es_th=1
+
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/06fbe3a11ec3e8ccdcc69b9c30d48f79afecc261/project_photos/Hackathon_Design_Archives/Comparative_Site_Images_GitHub/Google_Treatment.png" alt="treatment" height="400" width="250">
 
 ###### Medical Search Overview

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **User Centered Design Process**
+> [[Home]] ▸ **User Centered Design Process**
 
 ### Discovery
 * [Use Case Hypotheses] (https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Discovery-Use-Case-Hypotheses)

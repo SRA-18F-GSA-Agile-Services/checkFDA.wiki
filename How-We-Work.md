@@ -1,4 +1,4 @@
-[[Home]] ▸ [[Team Design Process]] ▸ **How We Work**
+[[Home]] ▸ [[Team Overview]] ▸ **How We Work**
 
 ### Daily Stand Ups 9am, 12pm, 3pm
 * What did you accomplish in the past 3 hours?

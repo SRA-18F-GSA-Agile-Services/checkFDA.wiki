@@ -25,7 +25,7 @@
 
 | Tool Name with link | Logo | Description  |
 | ------------- |------------| -----|
-| [Slack] (https://slack.com/)| ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/slack.jpeg)| Slack offers persistent chat rooms organized by topic, as well as private groups and direct messaging.
+| [Slack] (https://slack.com/)| ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/slack.jpeg)| Slack offers persistent chat rooms organized by topic, as well as private groups and direct messaging. For access contact Brian Conn @theconnman. 
 | [Waffle.io] (https://waffle.io/) | ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/waffleIO.png) | Waffle listens to the cues in your process to update your work status automatically. Waffle.io is integrated with GitHub and allows you to view issues related to a particular repository. It allows you to create your own columns of tasks and visualize the workflow of the repository. [Our Waffle.io board](https://waffle.io/SRA-18F-GSA-Agile-Services/SearchFDA)
 | [WebEx] (https://waffle.io/) | ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/WebEx.jpg) | WebEx is a company that provides on-demand collaboration, online meeting, web conferencing and videoconferencing applications. 
 | Conference Calls | ![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/conferenceCall.png) | Good Old Fashion Audio calls supported usually through a visual of some kind

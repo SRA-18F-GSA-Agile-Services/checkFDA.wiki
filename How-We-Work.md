@@ -18,9 +18,11 @@
 * **Friday 6/19**- Building a Backlog
 * **Monday 6/22**- Development begins, Draft Results page design, Build the MVP (minimal viable product) 
 * **Tuesday 6/23**- Finish the MVP
-* **Wednesday 6/24 - Thursday 6/25**- Implement Extra Features and Harden Final Product
-* **Friday 6/26**- DELIVER THE PRODUCT!
-
+* **Wednesday 6/24 - Thursday 6/25**- Implement Extra Features 
+* **Friday 6/26- Monday 6/29**- Use the user feedback to improve MVP and Extra Features
+* **Tuesday 6/30**- Harden Final Product
+* **Wednesday 7/1**- DELIVER THE PRODUCT!
+ 
 ### Development Kanban through [waffle.io](https://waffle.io/) 
 
 #### Development Kanban

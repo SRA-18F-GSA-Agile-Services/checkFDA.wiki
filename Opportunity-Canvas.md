@@ -1,0 +1,1 @@
+![](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/UX_Collab_Space_%20GSA_18F_Procurement/Strategy/Opportunity_Canvas.png)

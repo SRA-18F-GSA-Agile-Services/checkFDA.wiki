@@ -2,28 +2,35 @@
 
 ### Definition of Done
 
-Prior to marking a user story as done, the user story is:
-* coded including unit tests
-* peer-reviewed
-* checked into our dev branch
-* evaluated against suite of automated tests
-* deployed
-* functionally tested
-* vetted with our product owner
+A User Story is considered done once
+* A pull request with the desired functionality has been issued
+* The pull request is free of CodeNarc violations and has unit tested methods
+* The new functionality has been proven through suite automated tests
+* The code once peer reviewed has been merged into the dev branch
+  * Peer reviews insure quality through code organization and clarity, sufficient unit and automated testing, and non duplicated code. 
+* The build has been deployed to the staging site through Jenkins
+* The new functionality has been gone through functional user testing
+* The final version has been vetted with our product owner
 
 Additional considerations are applied to each user story, including code quality, security, accessibility, performance and scalability. 
 
-### Code Quality
+### Non Functional Requirements 
 
-During peer-reviews we focus on code quality to ensure the code is:
-* Clear
-* Organized
-* Sufficiently covered by effective automated tests
-* Written with clear and meaningful naming conventions
-* Accurate
-* Free of CodeNarc violations
-* Not duplicative
-* Refactored where necessary
+Performance – for example Response Time, Throughput, Utilization, Static Volumetric
+Scalability- through AWS instances with EBS
+Capacity- limitless through Cloud serve
+Availability- 
+Responsive
+Reliability
+Recoverability
+Maintainability
+Serviceability
+Security
+Regulatory
+Manageability
+Data Integrity
+Usability
+Interoperability
 
 ### Security
 

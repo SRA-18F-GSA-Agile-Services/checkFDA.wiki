@@ -1,6 +1,6 @@
 <img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/Hackathon_Design_Archives/checkFDA_Logo/checkFDA_logo.png" height="110" width="600">
 
-This Wiki contains information about SRA's and Frog's planning of the checkFDA application. The wiki is split two major sections. [Team Design Process ](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team-Design-Process) and [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process). Please visit those sub pages for more information
+This Wiki contains information about SRA's and Frog's planning of the checkFDA application. The wiki is split two major sections. [Team Design Process ](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Team-Design-Process) and [User Centered Design Process](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/User-Centered-Design-Process). For install instructions please see our [[Install Guide]]
 
 
 ## SRA
@@ -13,7 +13,7 @@ SRA was founded in 1978 and employs over 5,500 professionals who are passionate 
 For more information please visit us at [The SRA Website](https://www.sra.com/)
 
 ## Frog
-<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static%20wiki%20photos%20/frog.jpg">
+<img src="https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/blob/dev/project_photos/static-wiki-photos/frog.jpg">
 
 We began in Germany in 1969, and built a reputation for making products people love. As we grew, our work expanded from industrial design to software and into the full set of experiences people have with a brand. Today our global teams solve systemic problems, identify hidden opportunities, and bring new products to market.
 

@@ -20,15 +20,15 @@
 
 ### What could have gone better? How can we work better as a team? 
 
-1. Achieved our stride for our remote teams faster. Finding better ways to describe and show our ideas from the get go would have helped maximize our short amount of time. 
+1. Achieved our stride for our remote teams faster. Finding better ways to describe and show our ideas from the get go would have helped maximize our short amount of time. Wish we had more experience with hackathons beforehand. 
 
 2. Keeping active mindset for what specific tasks need to get done in a certain time frame. 
 
-3. Process feels slightly artificial at times. We all do agaile in some way shape or form but not completely. 
+3. Process feels slightly artificial at times. For example logging an issue rather than just talking to the developer right next to you who wrote the content (do both). We all do agile in some way shape or form but not completely. 
 
-4. Understanding the process and the other side of the team. Development vs UX and how they work together in this idea. Differs in every time frame. 2 year project vs 1 week vs today. 
+4. Understanding the process and the other side of the team. Development vs UX and how they work together in this idea. This differs in every time frame, Ex 2 year project vs 1 week vs today. 
 
-5. We all want a great product but what we have to know is that on both sides there are tradeoffs with the timeframe given. 
+5. We all want a great product but what we have to know is that on both sides there are tradeoffs with the time frame given. We do not want to be left with an app with all the feature halfway finished 
 
 6. Keep in mind that some of these processes can seem nebulous at times but it is important that we do them because they are valuable for the long term and if we were a real team that is distributed across the country. 
 
@@ -36,13 +36,13 @@
 
 8. Knowing peoples strengths ahead of time and all working locally rather than so many members working remotely. Communication is always an overhead. 
 
-9. Because we tried to do such a small task so fast we ran into dependency issues that did not allow us to work as efficiently as possible
+9. Because we tried to do such a small task so fast we ran into dependency issues that did not allow us to work as efficiently as possible. Now that we are past that we can iterate on the application more easily
 
 10. Talk about requirements of the RFQ so that we can confirm we are hitting all the requirements. 
 
 ### Shout Outs
 
-* Thanks Drew for the pizza
+* Thanks Drew for the pizza and for working on the charge code
 
 * Thanks Scott and Eric for working through a crazy test case (do smaller test cases haha)
 
@@ -54,4 +54,4 @@
 
 * Shout out to Caroline for organizing the data requirements helping understand what exactly is possible
 
-* Thanks Graham for knowing how to type and take pictures
+* Thanks Graham for knowing how to type/take notes and take pictures

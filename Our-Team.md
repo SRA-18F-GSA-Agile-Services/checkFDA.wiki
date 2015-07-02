@@ -3,7 +3,7 @@
 
 | Name            | Company | Position                                              | 
 | ----------------|:-------:| :-----------------------------------------------------|
-| Madorsky, Jennny| SRA     | Product Manager                                       |
+| Madorsky, Jenny| SRA     | Product Manager                                       |
 | Price, Drew     | SRA     | Delivery Manager                                      |
 | Ventre, Adam    | SRA     | Business Analyst                                      |
 | Turner, Graham  | SRA     | Business Analyst                                      |

@@ -20,6 +20,9 @@ The standards for most of our non functional requirements are dependent on AWS a
 
 By using AWS we can assure solutions regarding scalability, availability, reliability, and maintainability. If we were to continue this project we could assure scalability through load balancers for new EC2 instances for increased site traffic. For availability and reliability AWS EC2 SLA guarantees 99.95% up time or else a bill credit will be issued regarding the downtime. By using our MVC (Grails) and coding practices required by CodeNark allows our application retain maintainability. 
 
+##### Scalability
+* I need my site to scale dynamically to account for increased and decreased user traffic on checkFDA
+
 
 ### Security
 

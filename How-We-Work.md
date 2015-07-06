@@ -23,7 +23,7 @@
 * **Tuesday 6/30**- Harden Final Product
 * **Wednesday 7/1**- DELIVER THE PRODUCT!
  
-### Development Kanban through [waffle.io](https://waffle.io/) 
+### Development Kanban through [waffle.io](https://waffle.io/SRA-18F-GSA-Agile-Services/checkFDA) 
 
 #### Development Kanban
 1. **Backlog**- Just an idea with a relative business value and an estimated job size.

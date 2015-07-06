@@ -8,7 +8,7 @@ This Wiki contains information about SRA's and Frog's planning of the checkFDA a
 
 At SRA we combine our creativity, mission experience, technology acumen and domain expertise to deliver innovative IT solutions and professional services in support of the toughest mission and operational challenges of the U.S. government. We are inspired by our customers’ missions  and provide the best people, working together to generate the best ideas, to deliver the best possible performance - all driven by our enduring values of Honesty and Service®. 
 
-SRA was founded in 1978 and employs over 5,500 professionals who are passionate about creating innovative solutions that help solve some of the most complex challenges in national and homeland security, counterterrorism and intelligence, law enforcement, energy, the environment, health, veterans affairs, agriculture, commerce, transportation and beyond. 
+SRA was founded in 1978 and employs over 5,500 professionals who are passionate about creating innovative solutions that help solve some of the most complex challenges in national and homeland security, counter terrorism and intelligence, law enforcement, energy, the environment, health, veterans affairs, agriculture, commerce, transportation and beyond. 
 
 For more information please visit us at [The SRA Website](https://www.sra.com/)
 

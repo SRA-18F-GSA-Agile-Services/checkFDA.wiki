@@ -10,7 +10,7 @@
 ### Concepting
 * [Comparative Research] (https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Concepting-Comparative-Research)
 * [Ideation] (https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Concepting-Ideation)
-* Opportunity Canvas: TBD Holly
+* [Opportunity Canvas] (https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Opportunity-Canvas)
 
 ### Solutioning
 * [Story Map] (https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Solutioning-Story-Map)

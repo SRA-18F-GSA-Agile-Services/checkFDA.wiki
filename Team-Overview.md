@@ -9,5 +9,3 @@
 * [Our Standards](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Our-Standards): Production standards on what we consider production quality work
 
 * [Project Requirements](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Project-Requirements): Full project requirements from RFQ
-
-* [Our Companies](https://github.com/SRA-18F-GSA-Agile-Services/SearchFDA/wiki/Who-we-are): Basic Company information and more info link

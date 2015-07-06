@@ -4,15 +4,15 @@
 
 A User Story is considered done once
 * A pull request with the desired functionality has been issued
-* The pull request is free of CodeNarc violations and has unit tested methods
-* The new functionality has been proven through suite automated tests
+* The issued pull request is free of CodeNarc violations and has unit tested methods
+* The new functionality has been proven through a suite automated tests
 * The code once peer reviewed has been merged into the dev branch
   * Peer reviews insure quality through code organization and clarity, sufficient unit and automated testing, and non duplicated code. 
 * The build has been deployed to the staging site through Jenkins
-* The new functionality has been gone through functional user testing
+* The new functionality has been through functional user testing
 * The final version has been vetted with our product owner
 
-Additional considerations are applied to each user story, including code quality, security, accessibility, performance and scalability based on each user stories requirements. 
+Additional considerations are applied to each user story, including additions to code quality, security, accessibility, performance, and scalability based on each user story's requirements. 
 
 ### Non Functional Requirements 
 
